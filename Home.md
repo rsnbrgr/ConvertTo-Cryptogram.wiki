@@ -1,7 +1,7 @@
 # ConvertTo-Cryptogram
 This PowerShell script creates a fun "cryptogram" from any quote, phrase, or line of text you specify.  It converts a phrase to a "cryptogram" for people who like puzzles.  You solve the cryptogram by substituting a letter for each letter presented.  No letter represents more than one corresponding letter, and no letter represents itself.
 
-See Twitter's @BibleCryptogram account for a working example of how you can use this program.
+See Twitter's [@BibleCryptogram](https://twitter.com/BibleCryptogram) account for a working example of how you can use this program.
 
 ## Two common ways to call this script
 1. `ConvertTo-Cryptogram [-Phrase] <string> [<Common Parameters>]`
