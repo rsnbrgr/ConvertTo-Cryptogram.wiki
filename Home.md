@@ -4,5 +4,5 @@ This PowerShell script creates a fun "cryptogram" from any quote, phrase, or lin
 ## Two common ways to call this script
 1. `ConvertTo-Cryptogram [-Phrase] <string> [<Common Parameters>]`
 For example, the string `"I think, therefore I am"` will convert to a cryptogram with the details you need for its solution set.
-2. Get-Content quotes.txt | % { (ConvertTo-Cryptogram $_).Encoded }
+2. `Get-Content quotes.txt | % { (ConvertTo-Cryptogram $_).Encoded }`
 This will convert each line in a text file to a cryptogram, each with a different solution set.
